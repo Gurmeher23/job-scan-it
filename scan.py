@@ -72,7 +72,7 @@ def main():
     df = df[df["title"].str.len() > 2]
     # freshness
     df["date_posted"] = pd.to_datetime(df["date_posted"], errors="coerce").dt.date
-    df["days_old"] = df["date_posted"].apply(lambda d: (TODAY - d).days if isinstance(d, dt.date) else None)
+    df["days_old"] = df["date_posted"].apply(lambda d: None if (d is None or pd.isna(d)) else (TODAY - d).days)
     df = df[(df["days_old"].isna()) | (df["days_old"] <= MAX_DAYS)]
     # title filters
     df = df[df["title"].str.contains(INC) & ~df["title"].str.contains(EXC)]
@@ -101,7 +101,7 @@ def main():
 
 
 def row_md(r):
-    posted = r["date_posted"].isoformat() if isinstance(r["date_posted"], dt.date) else "n/a"
+    posted = r["date_posted"].isoformat() if (r["date_posted"] is not None and pd.notna(r["date_posted"])) else "n/a"
     flag = " ⚠ sector check (pharma/chemicals words in text)" if r["sector_flag"] else ""
     new = "NEW " if r["new"] else ""
     site = str(r["site"]).capitalize()
