@@ -34,5 +34,6 @@ jobs:
             echo "no changes"
           else
             git commit -m "scan $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase -X theirs origin main || true
             git push
           fi
