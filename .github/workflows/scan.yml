@@ -1,0 +1,38 @@
+name: daily-scan
+
+on:
+  schedule:
+    - cron: "30 17 * * *"   # 17:30 UTC = 18:30 Rome (19:30 in summer)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run scan
+        run: python scan.py
+      - name: Commit results
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          git add latest.md latest.csv seen.csv
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "scan $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
