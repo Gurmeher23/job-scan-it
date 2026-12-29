@@ -2,6 +2,7 @@ name: daily-scan
 
 on:
   schedule:
+    - cron: "30 6 * * *"    # 06:30 UTC = 07:30 Rome (08:30 in summer)
     - cron: "30 17 * * *"   # 17:30 UTC = 18:30 Rome (19:30 in summer)
   workflow_dispatch: {}
 
