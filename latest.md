@@ -1,6 +1,6 @@
 # Daily scan: senior legal, compliance, QHSE and sustainability roles, Northern Italy
 
-Run: 2026-12-29 12:36 Europe/Rome. Window: postings from the last 14 days. Sources: Indeed, Linkedin. Matches: 100, new since the previous run: 100.
+Run: 2026-12-29 12:48 Europe/Rome. Window: postings from the last 14 days. Sources: Indeed, Linkedin. Matches: 100, new since the previous run: 100.
 
 How to read this: tier A titles carry director-level words (head of, director, direttore, general counsel, chief, responsabile); tier B are manager or lead titles that may still have director scope, check the posting. Rows marked NEW were not in any earlier run. A sector warning means the company or text mentions pharma or chemicals; verify before applying. Open every link before judging it, listings can close within days.
 

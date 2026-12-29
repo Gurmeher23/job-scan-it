@@ -97,6 +97,7 @@ def main():
     df = df.sort_values(["new", "tier", "days_old"], ascending=[False, True, True], na_position="last")
     df.to_csv(os.path.join(HERE, "latest.csv"), index=False)
     write_markdown(df)
+    write_html(df)
     print(f"done: {len(raw)} raw rows -> {len(df)} matches ({int(df['new'].sum())} new)")
 
 
@@ -109,6 +110,48 @@ def row_md(r):
     return (f"- {new}**{r['title']}**, {r['company'] or 'company not shown'}, {loc}. Posted {posted} ({site}).{flag}\n"
             f"  Link: {r['job_url']}\n"
             f"  Snippet: {r['snippet'] or 'no text captured, open the link'}\n")
+
+
+def write_html(df):
+    import html as _h
+    os.makedirs(os.path.join(HERE, "docs"), exist_ok=True)
+    def esc(x): return _h.escape(str(x) if x is not None else "")
+    parts = ['<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Daily scan: senior legal, compliance, QHSE and sustainability roles, Northern Italy</title>'
+             '<meta name="viewport" content="width=device-width, initial-scale=1"><style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.45}li{margin:0 0 1rem}small{color:#555}</style></head><body>',
+             '<h1>Daily scan: senior legal, compliance, QHSE and sustainability roles, Northern Italy</h1>',
+             f'<p>Run: {NOW.strftime("%Y-%m-%d %H:%M")} Europe/Rome. Window: postings from the last {MAX_DAYS} days. Sources: {", ".join(s_.capitalize() for s_ in SENIOR_SITES)}. '
+             f'Matches: {len(df)}, new since the previous run: {int(df["new"].sum())}.</p>',
+             '<p>Tier A titles carry director-level words (head of, director, direttore, general counsel, chief, responsabile); tier B are manager or lead titles that may still have director scope, check the posting. '
+             'NEW means not seen in any earlier run. A sector warning means the company or text mentions pharma or chemicals; verify before applying. Open every link before judging it, listings can close within days.</p>']
+    for tier, label in (("A", "Tier A: director-level titles"), ("B", "Tier B: manager and lead titles, check scope")):
+        sub = df[df["tier"] == tier]
+        parts.append(f"<h2>{label} ({len(sub)})</h2>")
+        if not len(sub):
+            parts.append("<p>None in this window.</p>"); continue
+        parts.append("<ol>")
+        for _, r in sub.head(int(CFG.get("max_rows_per_tier", 40))).iterrows():
+            posted = r["date_posted"].isoformat() if (r["date_posted"] is not None and pd.notna(r["date_posted"])) else "n/a"
+            flag = " <strong>Sector check: pharma or chemicals words in text.</strong>" if r["sector_flag"] else ""
+            new = "<strong>NEW</strong> " if r["new"] else ""
+            parts.append(f'<li>{new}<strong>{esc(r["title"])}</strong>, {esc(r["company"]) or "company not shown"}, {esc(clean(r["location"], 60) or "n/a")}. '
+                         f'Posted {posted} ({esc(str(r["site"]).capitalize())}).{flag}<br>'
+                         f'<a href="{esc(r["job_url"])}">{esc(r["job_url"])}</a><br><small>{esc(r["snippet"]) or "no text captured, open the link"}</small></li>')
+        parts.append("</ol>")
+    parts.append('<p><a href="latest.md">Markdown version</a> · <a href="latest.csv">CSV</a></p></body></html>')
+    open(os.path.join(HERE, "docs", "index.html"), "w", encoding="utf-8").write("\n".join(parts))
+    import shutil
+    shutil.copy2(os.path.join(HERE, "latest.md"), os.path.join(HERE, "docs", "latest.md"))
+    shutil.copy2(os.path.join(HERE, "latest.csv"), os.path.join(HERE, "docs", "latest.csv"))
+
+
+def load_latest():
+    """Rebuild the frame from latest.csv (render-only mode, no scraping)."""
+    df = pd.read_csv(os.path.join(HERE, "latest.csv"))
+    df["date_posted"] = pd.to_datetime(df["date_posted"], errors="coerce").dt.date
+    for c in ("new", "sector_flag"):
+        df[c] = df[c].astype(str).str.lower().eq("true")
+    df["snippet"] = df["snippet"].fillna("")
+    return df
 
 
 def write_markdown(df):
@@ -131,4 +174,7 @@ def write_markdown(df):
 
 
 if __name__ == "__main__":
-    main()
+    if "--render-only" in sys.argv:
+        _df = load_latest(); write_markdown(_df); write_html(_df); print("rendered from latest.csv:", len(_df))
+    else:
+        main()
