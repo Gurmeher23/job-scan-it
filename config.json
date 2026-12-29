@@ -1,0 +1,50 @@
+{
+  "country_indeed": "Italy",
+  "sites": ["indeed", "linkedin"],
+  "locations": ["Milano, Lombardia, Italia", "Pordenone, Friuli-Venezia Giulia, Italia"],
+  "search_terms": [
+    "Head of Legal",
+    "General Counsel",
+    "Legal Director",
+    "Direttore Affari Legali",
+    "Responsabile Affari Legali",
+    "Legal and Compliance Director",
+    "Compliance Director",
+    "Head of Compliance",
+    "Corporate Affairs Director",
+    "Regulatory Affairs Director Food",
+    "QHSE Director",
+    "HSE Director",
+    "Direttore Qualità Sicurezza Ambiente",
+    "Responsabile QHSE",
+    "Sustainability Director",
+    "Head of Sustainability",
+    "Quality Director Food",
+    "Direttore Qualità Alimentare"
+  ],
+  "hours_old": 336,
+  "max_days_old": 14,
+  "results_per_term": 25,
+  "max_rows_per_tier": 40,
+  "title_include": [
+    "legal", "counsel", "giurid", "affari legali", "affari societari", "corporate affairs",
+    "compliance", "regulatory", "affari regolatori",
+    "qhse", "hse", "ehs", "sicurezza ambiente", "salute e sicurezza", "health.{0,6}safety",
+    "sustainab", "sostenibil", "esg",
+    "quality", "qualit[àa]"
+  ],
+  "title_exclude": [
+    "junior", "intern", "stage", "stagist", "tirocin", "apprendist", "neolaureat", "graduate",
+    "assistant", "assistente", "specialist", "specialista", "analyst", "analista", "paralegal",
+    "addett", "impiegat", "operator", "operaio", "tecnico", "technician", "auditor", "ispettore",
+    "consultant", "consulente", "sales", "commerciale", "account", "it compliance", "software", "developer",
+    "medical", "clinical", "pharmacovig", "farmacovig", "nurse", "infermier"
+  ],
+  "director_words": [
+    "head of", "director", "direttore", "direttrice", "general counsel", "chief", "\\bvp\\b", "vice president",
+    "responsabile", "head"
+  ],
+  "sector_flag_words": [
+    "pharma", "farmaceutic", "chemical", "chimic", "biotech", "medical device", "dispositivi medici"
+  ]
+}
