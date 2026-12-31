@@ -1,26 +1,26 @@
 # Daily scan: senior legal, compliance, QHSE and sustainability roles, Northern Italy
 
-Run: 2026-12-30 23:54 Europe/Rome. Window: postings from the last 14 days. Sources: Indeed, Linkedin. Matches: 73, new since the previous run: 5.
+Run: 2026-12-31 15:48 Europe/Rome. Window: postings from the last 14 days. Sources: Indeed, Linkedin. Matches: 74, new since the previous run: 5.
 
 How to read this: tier A titles carry director-level words (head of, director, direttore, general counsel, chief, responsabile); tier B are manager or lead titles that may still have director scope, check the posting. Rows marked NEW were not in any earlier run. A sector warning means the company or text mentions pharma or chemicals; verify before applying. Open every link before judging it, listings can close within days.
 
 
-## Tier A: director-level titles (26)
+## Tier A: director-level titles (28)
 
-- NEW **Responsabile Laboratorio Qualità**, WeHunt, Milan, Lombardy, Italy. Posted 2026-12-29 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4506221684
-  Snippet: no text captured, open the link
-
-- NEW **Responsabile HSE**, Jefferson Wells Italia, Udine, Friuli-Venezia Giulia, Italy. Posted n/a (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4507385668
+- NEW **Responsabile HSE**, ER Solutions - Ponteggi & Innovazione, Novate Milanese, Lombardy, Italy. Posted n/a (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4507599290
   Snippet: no text captured, open the link
 
 - **Smart Content Development Director | Legal Content**, Wolters Kluwer, Milano, LOM, IT. Posted 2026-12-29 (Indeed).
   Link: https://it.indeed.com/viewjob?jk=39f337c9d9e17f34
   Snippet: Smart Content Development Director \ Legal Content ======================================================= About the role The Smart Content Development Director acts as the business leader for the Smart Content portfolio of the Legal \& Regulatory (LR) divisio
 
-- **Responsabile qualità del prodotto**, PMP, the Application Specialist, Coseano, Friuli-Venezia Giulia, Italy. Posted 2026-12-29 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4492010079
+- **Responsabile Qualità, Affari Regolatori e Conformità Normativa**, IDI EVOLUTION, Concorezzo, Lombardy, Italy. Posted 2026-12-29 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4507024355
+  Snippet: no text captured, open the link
+
+- **Responsabile Laboratorio Qualità**, WeHunt, Milan, Lombardy, Italy. Posted 2026-12-29 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4506221684
   Snippet: no text captured, open the link
 
 - **General Counsel (remote)**, Canonical, Milan, Lombardy, Italy. Posted 2026-12-27 (Linkedin).
@@ -31,6 +31,10 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4506631834
   Snippet: no text captured, open the link
 
+- **Senior Director, Corporate Affairs, Communications and Policy Advocacy, Italy**, Revolution Medicines, Milan, Lombardy, Italy. Posted 2026-12-27 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4497763107
+  Snippet: no text captured, open the link
+
 - **Consulting Director – Health & Safety Culture and Human Performance**, ERM, Milan, Lombardy, Italy. Posted 2026-12-27 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4504733046
   Snippet: no text captured, open the link
@@ -39,16 +43,16 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4498582004
   Snippet: no text captured, open the link
 
-- **Consulting Director, Sustainable Product and Supply Chain (m/w/d) (Director Level)**, ERM, n/a. Posted 2026-12-25 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4504279030
+- **Responsabile ASSICURAZIONE QUALITA’**, Gualapack S.p.A., Piacenza, Emilia-Romagna, Italy. Posted 2026-12-25 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4505263541
   Snippet: no text captured, open the link
 
 - **Associate Director, Distribution & Regional Quality, Europe, Italy Quality Head**, BeOne Medicines, n/a. Posted 2026-12-25 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4497327977
   Snippet: no text captured, open the link
 
-- **Responsabile ASSICURAZIONE QUALITA’**, Gualapack S.p.A., Piacenza, Emilia-Romagna, Italy. Posted 2026-12-25 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4505263541
+- **Consulting Director, Sustainable Product and Supply Chain (m/w/d) (Director Level)**, ERM, n/a. Posted 2026-12-25 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4504279030
   Snippet: no text captured, open the link
 
 - **Direttore Legale e Affari Societari**, Intermedia Selection, Milan, Lombardy, Italy. Posted 2026-12-23 (Linkedin).
@@ -65,10 +69,6 @@ How to read this: tier A titles carry director-level words (head of, director, d
 
 - **RESPONSABILE QUALITÀ E AVANZAMENTO PRODUZIONE – SETTORE TESSILE**, I AM srl, Albavilla, Lombardy, Italy. Posted 2026-12-23 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4505923457
-  Snippet: no text captured, open the link
-
-- **RESPONSABILE QUALITÀ PRODOTTO**, Italian Gasket, Paratico, Lombardy, Italy. Posted 2026-12-23 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4495159576
   Snippet: no text captured, open the link
 
 - **RESPONSABILE QUALITA’ e AMBIENTE – METALMECCANICA – FRIULI**, MODULO Group, Venice, Veneto, Italy. Posted 2026-12-22 (Linkedin).
@@ -103,6 +103,10 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4502512374
   Snippet: no text captured, open the link
 
+- **Responsabile HSE**, Vistra Srl, Arconate, Lombardy, Italy. Posted 2026-12-18 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4502098790
+  Snippet: no text captured, open the link
+
 - **RESPONSABILE QUALITA’ (rif. VEC 09/2026)**, HR Executive - Ricerca e Selezione del Personale, n/a. Posted 2026-12-18 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4490464102
   Snippet: no text captured, open the link
@@ -111,24 +115,40 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4501695914
   Snippet: no text captured, open the link
 
-
-## Tier B: manager and lead titles, check scope (47)
-
-- NEW **Qualis Compliance & Legal Manager**, ANV, Milan, Lombardy, Italy. Posted n/a (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4507391618
+- **Responsabile HSE**, Jefferson Wells Italia, Udine, Friuli-Venezia Giulia, Italy. Posted n/a (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4507385668
   Snippet: no text captured, open the link
 
-- NEW **EHS Manager | Italy**, Kirby Group Engineering, Milan, Lombardy, Italy. Posted n/a (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4499011911
+
+## Tier B: manager and lead titles, check scope (46)
+
+- NEW **Total quality manager edilizia**, LHH, Bergamo, Lombardy, Italy. Posted 2026-12-24 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4504933857
   Snippet: no text captured, open the link
 
-- NEW **Project HSE Manager - German Projects**, Prysmian, Milan, Lombardy, Italy. Posted n/a (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4484080517
+- NEW **Regulatory Affairs - Crop Protection**, ADAMA Ltd., Milan, Lombardy, Italy. Posted n/a (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4507389522
+  Snippet: no text captured, open the link
+
+- NEW **HSE Manager (f/m/d)**, Freudenberg Sealing Technologies, Castelli Calepio, Lombardy, Italy. Posted n/a (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4484726291
+  Snippet: no text captured, open the link
+
+- NEW **Continuous Improvement Manager, ICQA (Inventory Control and Quality Assurance), ICQA**, Amazon, Venice, Veneto, Italy. Posted n/a (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4494680644
   Snippet: no text captured, open the link
 
 - **Legal counsel, corporate, Milan**, Bending Spoons, Milano, LOM, IT. Posted 2026-12-29 (Indeed).
   Link: https://it.indeed.com/viewjob?jk=3c4f3c8892bb2339
   Snippet: Responsibilities -------------------- Support acquisitions and extraordinary operations Advise on cross\-border acquisitions and other high\-stakes projects, conducting due diligence, analyzing and drafting transaction documents, and following post\-completion
+
+- **Associate Manager, Investigations Diligence and Compliance**, Kroll, Milan, Lombardy, Italy. Posted 2026-12-29 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4481467814
+  Snippet: no text captured, open the link
+
+- **FSP Regulatory Affairs Manager - Regulatory Intelligence MC**, Thermo Fisher Scientific, Milan, Lombardy, Italy. Posted 2026-12-29 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4505088237
+  Snippet: no text captured, open the link
 
 - **HSE Lead**, ContourGlobal, Milan, Lombardy, Italy. Posted 2026-12-29 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4505065875
@@ -150,10 +170,6 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4505022178
   Snippet: no text captured, open the link
 
-- **Quality Manager**, Alias-Executive, n/a. Posted 2026-12-28 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4505004841
-  Snippet: no text captured, open the link
-
 - **Legal counsel, compliance, Milan**, Bending Spoons, Milan, Lombardy, Italy. Posted 2026-12-27 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4505531444
   Snippet: no text captured, open the link
@@ -162,16 +178,16 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4506389669
   Snippet: no text captured, open the link
 
-- **FIELD QUALITY MANAGER**, Thélios, Milan, Lombardy, Italy. Posted 2026-12-26 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4482132698
-  Snippet: no text captured, open the link
-
 - **Legal Counsel, Italy**, Novocure, Milan, Lombardy, Italy. Posted 2026-12-25 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4497135938
   Snippet: no text captured, open the link
 
 - **Quality Manager**, Wyser, Milan, Lombardy, Italy. Posted 2026-12-25 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4496101667
+  Snippet: no text captured, open the link
+
+- **Group Legal - Legal Counsel – Investment Banking & Global Markets**, UniCredit, n/a. Posted 2026-12-24 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4504988648
   Snippet: no text captured, open the link
 
 - **AI Compliance Manager**, EssilorLuxottica, Milano, LOM, IT. Posted 2026-12-23 (Indeed).
@@ -206,16 +222,16 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4505946833
   Snippet: no text captured, open the link
 
+- **Supplier Quality Manager  - Settore Acciao**, Hays, Udine, Friuli-Venezia Giulia, Italy. Posted 2026-12-23 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4503812502
+  Snippet: no text captured, open the link
+
 - **Group Quality Assurance Manager**, ManpowerGroup Italia, Pieve Albignola, Lombardy, Italy. Posted 2026-12-23 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4505960336
   Snippet: no text captured, open the link
 
 - **Health & Safety Expert (Focal Point)**, Jefferson Wells Italia, Udine, Friuli-Venezia Giulia, Italy. Posted 2026-12-23 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4505920285
-  Snippet: no text captured, open the link
-
-- **Supplier Quality Manager  - Settore Acciao**, Hays, Udine, Friuli-Venezia Giulia, Italy. Posted 2026-12-23 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4503812502
   Snippet: no text captured, open the link
 
 - **Audit & Compliance Manager**, Alias-Executive, Milan, Lombardy, Italy. Posted 2026-12-22 (Linkedin).
@@ -254,24 +270,16 @@ How to read this: tier A titles carry director-level words (head of, director, d
   Link: https://www.linkedin.com/jobs/view/4499167757
   Snippet: no text captured, open the link
 
+- **AVP Regulatory & Reporting**, Chaberton Professionals, Milan, Lombardy, Italy. Posted 2026-12-21 (Linkedin).
+  Link: https://www.linkedin.com/jobs/view/4502886827
+  Snippet: no text captured, open the link
+
 - **QHSE Manager**, Metlen, Milan, Lombardy, Italy. Posted 2026-12-21 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4504576869
   Snippet: no text captured, open the link
 
 - **Plant HSE Manager - RSPP**, Pirelli, Bollate, Lombardy, Italy. Posted 2026-12-21 (Linkedin).
   Link: https://www.linkedin.com/jobs/view/4504803922
-  Snippet: no text captured, open the link
-
-- **Site HSE Manager**, Prysmian, Milan, Lombardy, Italy. Posted 2026-12-21 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4504892455
-  Snippet: no text captured, open the link
-
-- **Manager Quality Assurance**, Enovis, San Daniele del Friuli, Friuli-Venezia Giulia, Italy. Posted 2026-12-20 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4504531839
-  Snippet: no text captured, open the link
-
-- **Group QHSE Manager**, BRACCHI Logistics, Fara Gera d'Adda, Lombardy, Italy. Posted 2026-12-18 (Linkedin).
-  Link: https://www.linkedin.com/jobs/view/4502924649
   Snippet: no text captured, open the link
 
 
